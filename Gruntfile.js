@@ -1,4 +1,3 @@
-/* eslint-env node */
 module.exports = function ( grunt ) {
 	const conf = grunt.file.readJSON( 'extension.json' );
 
