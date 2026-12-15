@@ -55,5 +55,3 @@ git clone https://gerrit.wikimedia.org/r/mediawiki/extensions/examples.git
 
   However, please do not merge such patches, so that the next person can
   follow the exercise too.
-
-## How much can I make CI hate me
