@@ -7,7 +7,7 @@ The basic structure of this repository is based on the BoilerPlate extension.
 
 ## Usage
 
-This repository is for reading, and contains verbose guidances and comments
+This repository is for reading, and contains verbose guidance and comments
 along the way. You can freely copy snippets from here. To start your own
 extension, it is recommended to copy the BoilerPlate extension instead.
 
@@ -36,7 +36,7 @@ To run the checks for JavaScript, JSON, and CSS:
 
 * Run `npm install`
 
-This will intall testing software to `node_modules/` in the current directory/
+This will install testing software to `node_modules/` in the current directory/
 
 Now, run `npm test` to run the automated front-end code checks..
 
@@ -50,8 +50,8 @@ git clone https://gerrit.wikimedia.org/r/mediawiki/extensions/examples.git
 
 * `TODO` comments in this repo are left on purpose.
 
-  You're welcome to [follow the excercises](https://www.mediawiki.org/wiki/User:Krinkle/MediaWiki_Introduction_2023) and try to fix these locally, save it as patch,
+  You're welcome to [follow the exercises](https://www.mediawiki.org/wiki/User:Krinkle/MediaWiki_Introduction_2023) and try to fix these locally, save it as patch,
   and upload such commit as a patch on Gerrit.
 
   However, please do not merge such patches, so that the next person can
-  follow the excercise too.
+  follow the exercise too.
